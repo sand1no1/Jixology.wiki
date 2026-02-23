@@ -9,4 +9,4 @@ Jixology
 * Javier Luis Castillo Solórzan | A01658415
 
 **Objetivo**
-* Desarollar un website para la gestion y manejo de proyectos de software 
+* Desarollar un website para la gestion y manejo de proyectos de software.
