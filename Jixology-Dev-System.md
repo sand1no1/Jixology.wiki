@@ -9,7 +9,12 @@ Jixology
 * Javier Luis Castillo Solórzan | A01658415
 
 **Objetivo**
-* Desarollar un website para la gestion y manejo de proyectos de software.
+*Buscamos ofrecer una plataforma intuitiva con atractivo visual para que el equipo técnico tenga el espacio de gestionar los proyectos tecnológicos eficientemente y que los stakeholders puedan tener una herramienta de análisis del desempeño de cada proyecto para reconocer su viabilidad fácilmente.
+
+**Visión**
+*Brindar las capacidades y herramientas necesarias a la empresa para poder gestionar los proyectos en todos los niveles, creando herramientas a la medida y especializadas para la tarea, disponibles únicamente para el socio con una observabilidad completa de grupos de proyectos, tareas y team members para que tanto stakeholders como team leads puedan tener un control completo del proyecto y facilitar mejoras con datos reales y métricas definidas.
+
+
 
 
 https://docs.google.com/spreadsheets/d/1BgZGh_0CKLkH3w4G8TWgmfjb4Kf_pFo0Yz2g_7NWyHo/edit?usp=sharing
