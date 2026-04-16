@@ -25,13 +25,18 @@ Jixology
 
 **SRS:**
 * https://tecmx-my.sharepoint.com/:w:/g/personal/a00838292_tec_mx/IQAUNNRrZAEHS7rH7TG6qvQuAU2G-yi6BV_9bTRl2bZ-3-s?e=58dUr9
+
 **Modelo de entidad de relacion**
 * https://lucid.app/lucidchart/7f2cff67-19bc-495c-844d-b5434bd5db40/edit?viewport_loc=-14%2C-180%2C1759%2C1439%2C0_0&invitationId=inv_4953b613-add7-4704-b933-40fa3c658e38
+
 **Mock Up:**
 * https://www.figma.com/design/GrJtZx3eroW98DCg1vznwy/Figma-Jixology?node-id=0-1&t=qK4euzSRgQ08QVYt-1
+
 **Presentacion Inicial de propuesta de proyecto:**
 * https://docs.google.com/presentation/d/1Bi2vDFNFAFEBDzb50k6QmgDsLvC1uejjuhVcBYG61Gs/edit?usp=sharing
+
 **Presentacion de Sprint 1**
 * https://docs.google.com/presentation/d/1ou3koQjEpYC-thHbeeX-KgkJTX8bbONs/edit?usp=sharing&ouid=110028700596361348349&rtpof=true&sd=true
-**Backlog:**
+
+**Backlog(Jira):**
 * https://jixology-devsys.atlassian.net/jira/software/projects/DEV/boards/3/backlog
