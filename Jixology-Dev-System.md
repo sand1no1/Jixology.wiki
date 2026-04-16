@@ -19,7 +19,7 @@ Jixology
 **Diagramas UML:**
 * https://docs.google.com/document/d/1hk28U32jzhu92xyUvgG-P6bK2wye_qd3pP1zWFLJLBE/edit?usp=sharing
 
-**Matriz de Trazabilidad y Pruebas de Caja Negra:**
+**Matriz de Trazabilidad**
 * https://docs.google.com/spreadsheets/d/1BgZGh_0CKLkH3w4G8TWgmfjb4Kf_pFo0Yz2g_7NWyHo/edit?usp=sharing
 * https://docs.google.com/document/d/189wBYnJzgHK58mwu6CIhZ3Ihx6C7way5/edit?usp=sharing&ouid=110028700596361348349&rtpof=true&sd=true
 
@@ -43,3 +43,6 @@ Jixology
 
 **Arquitectura**
 * https://lucid.app/lucidspark/8db181ff-5e9a-47d3-9c64-d20bb368af74/edit?invitationId=inv_196cd2f8-2df9-4294-a420-025c765bde0e&page=0_0#
+
+Pruebas de Caja Negra
+* https://docs.google.com/spreadsheets/d/1hPC2yIOFGSqVP2C5vy00NoOOccOyY2J7TfKN6kXrlIc/edit?usp=sharing
