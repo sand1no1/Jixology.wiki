@@ -17,7 +17,7 @@ Jixology
 
 
 **Diagramas UML:**
-https://docs.google.com/document/d/1hk28U32jzhu92xyUvgG-P6bK2wye_qd3pP1zWFLJLBE/edit?usp=sharing
+* https://docs.google.com/document/d/1hk28U32jzhu92xyUvgG-P6bK2wye_qd3pP1zWFLJLBE/edit?usp=sharing
 **Matriz de Trazabilidad y Pruebas de Caja Negra:**
 https://docs.google.com/spreadsheets/d/1BgZGh_0CKLkH3w4G8TWgmfjb4Kf_pFo0Yz2g_7NWyHo/edit?usp=sharing
 https://docs.google.com/document/d/189wBYnJzgHK58mwu6CIhZ3Ihx6C7way5/edit?usp=sharing&ouid=110028700596361348349&rtpof=true&sd=true
@@ -31,3 +31,5 @@ https://www.figma.com/design/GrJtZx3eroW98DCg1vznwy/Figma-Jixology?node-id=0-1&t
 https://docs.google.com/presentation/d/1Bi2vDFNFAFEBDzb50k6QmgDsLvC1uejjuhVcBYG61Gs/edit?usp=sharing
 **Presentacion de Sprint 1**
 https://docs.google.com/presentation/d/1ou3koQjEpYC-thHbeeX-KgkJTX8bbONs/edit?usp=sharing&ouid=110028700596361348349&rtpof=true&sd=true
+**Backlog:**
+https://jixology-devsys.atlassian.net/jira/software/projects/DEV/boards/3/backlog
