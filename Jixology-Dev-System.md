@@ -40,3 +40,6 @@ Jixology
 
 **Backlog(Jira):**
 * https://jixology-devsys.atlassian.net/jira/software/projects/DEV/boards/3/backlog
+
+**Arquitectura**
+* https://lucid.app/lucidspark/8db181ff-5e9a-47d3-9c64-d20bb368af74/edit?invitationId=inv_196cd2f8-2df9-4294-a420-025c765bde0e&page=0_0#
